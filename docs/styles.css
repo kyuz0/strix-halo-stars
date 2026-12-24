@@ -136,3 +136,9 @@ h2 { padding-left: 12px; border-left: 2px solid var(--brand-gold); font-size: 28
   h1 { font-size: 30px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.episode-detail .show-subscribe { margin-top: 20px; padding-bottom: 12px; border-bottom: var(--brand-border); }
+.platform-links a { min-height: 44px; }
+@media (max-width: 580px) {
+  .social-links.platform-links { display: grid; grid-template-columns: max-content max-content; gap: 0 20px; }
+}
